@@ -1,0 +1,8 @@
+# cutoff-tester
+
+> Offline browser utility for audit cutoff testing: splits transaction logs around the balance-sheet date into current-period, next-period, and near-boundary items and exports a cutoff testing workpaper with review columns left blank. Zero data uploads.
+
+## Usage
+
+- Live demo: https://lee2277-t.github.io/cutoff-tester/
+- Entry: open `index.html` locally (or download `audit-toolbox-v1.2.zip`)
